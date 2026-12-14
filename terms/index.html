@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carom Café · Terms of Use</title>
+<meta name="description" content="Carom Café: a cosy slide-and-merge café puzzle game for iPhone and iPad.">
+<link rel="icon" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<style>
+:root{--bg:#F7EEDD;--card:#FFFBF2;--line:#EADBC1;--ink:#4A2A10;--body:#6B4A2E;--muted:#9A7B5C;
+--red:#E5483A;--red-dark:#A92E22;--red-top:#FF6E5E;--green:#4CAF50;--green-dark:#2E7D32;--caramel:#B9773A;
+--shadow:0 3px 0 #E4D2B4,0 10px 30px rgba(110,70,30,.08);color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#1C130C;--card:#2A1D13;--line:#3D2C1E;--ink:#F7E8D3;--body:#DCC6AC;
+--muted:#AC9175;--shadow:0 3px 0 #120B06,0 10px 30px rgba(0,0,0,.25)}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+font:500 17px/1.6 ui-rounded,"SF Pro Rounded",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+background-image:repeating-linear-gradient(90deg,transparent 0 46px,rgba(150,110,60,.05) 46px 48px)}
+a{color:var(--caramel);font-weight:700;text-underline-offset:3px}
+.wrap{max-width:700px;margin:0 auto;padding:0 18px}
+header{padding:22px 0 6px}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.brand img{width:46px;height:46px;border-radius:12px;box-shadow:0 2px 0 rgba(0,0,0,.12)}
+.brand span{font-weight:900;font-size:22px;letter-spacing:-.01em}
+nav{display:flex;gap:6px}
+nav a{text-decoration:none;color:var(--muted);font-weight:800;font-size:15px;padding:8px 14px;border-radius:999px}
+nav a:hover{color:var(--ink)}
+nav a[aria-current]{background:var(--card);color:var(--ink);box-shadow:var(--shadow)}
+main{padding:26px 0 40px}
+.logo{font-weight:900;font-size:54px;line-height:1;margin:0;color:#FFF3DC;letter-spacing:-.01em;
+-webkit-text-stroke:9px #5B3413;paint-order:stroke fill;text-shadow:0 5px 0 #5B3413}
+.logo b{color:#F6A93B;font-weight:900}
+.hero{display:flex;gap:22px;align-items:center;margin:8px 0 26px}
+.hero img{width:108px;height:108px;border-radius:26px;box-shadow:0 6px 0 rgba(91,52,19,.25),0 14px 30px rgba(91,52,19,.2);flex:none}
+.hero p{margin:12px 0 0;color:var(--body);font-weight:700}
+.ribbon{position:relative;display:block;width:max-content;max-width:100%;margin:6px auto 22px;padding:10px 30px 12px;
+background:linear-gradient(var(--red-top),var(--red) 55%);color:#fff;border-radius:14px;font-weight:900;font-size:30px;line-height:1.15;
+text-align:center;text-shadow:0 2px 0 var(--red-dark);box-shadow:0 4px 0 var(--red-dark)}
+.ribbon::before,.ribbon::after{content:"";position:absolute;top:14px;width:26px;height:100%;background:var(--red-dark);z-index:-1}
+.ribbon::before{left:-16px;clip-path:polygon(0 0,100% 0,100% 100%,0 100%,38% 50%)}
+.ribbon::after{right:-16px;clip-path:polygon(0 0,100% 0,62% 50%,100% 100%,0 100%)}
+.card{background:var(--card);border-radius:24px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.meta{color:var(--muted);font-size:14px;font-weight:700;text-align:center;margin:-10px 0 18px}
+.intro{font-size:18px;color:var(--ink);font-weight:700;padding:20px 24px;margin:0 0 16px}
+.doc{padding:6px 24px 14px}
+h2{font-size:19px;line-height:1.3;margin:22px 0 8px;font-weight:900;color:var(--ink)}
+p{color:var(--body);margin:0 0 12px}
+.contact{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:20px 24px;margin-bottom:26px}
+.contact h2{margin:0 0 2px}
+.contact p{margin:0;font-size:15px}
+.button{display:inline-block;text-decoration:none;color:#fff;font-weight:900;font-size:17px;padding:13px 26px;border-radius:999px;
+background:linear-gradient(#7BD67F,var(--green) 55%);box-shadow:0 4px 0 var(--green-dark);text-shadow:0 1px 0 var(--green-dark)}
+.button:active{transform:translateY(3px);box-shadow:0 1px 0 var(--green-dark)}
+.kicker{font-size:13px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 10px 6px}
+details{border-top:1px solid var(--line)}
+details:first-child{border-top:0}
+summary{list-style:none;cursor:pointer;padding:17px 22px;font-weight:900;display:flex;justify-content:space-between;align-items:center;gap:14px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";width:9px;height:9px;flex:none;border-right:3px solid var(--caramel);border-bottom:3px solid var(--caramel);
+transform:rotate(45deg) translateY(-3px);transition:transform .2s ease}
+details[open] summary::after{transform:rotate(-135deg) translateY(-2px)}
+.answer{padding:0 22px 8px}
+footer{color:var(--muted);font-size:14px;font-weight:700;text-align:center;padding:4px 0 40px}
+footer a{color:var(--muted)}
+@media (max-width:520px){.logo{font-size:42px;-webkit-text-stroke:7px #5B3413}.hero img{width:84px;height:84px;border-radius:20px}
+.ribbon{font-size:25px}.intro{font-size:17px}}
+</style>
+</head>
+<body>
+<header class="wrap"><div class="bar">
+<a class="brand" href=".././"><img src="../assets/icon.png" alt=""><span>Carom Café</span></a>
+<nav aria-label="Pages"><a href=".././">Help</a><a href="../privacy/">Privacy</a><a href="../terms/" aria-current="page">Terms</a></nav>
+</div></header>
+<main class="wrap">
+
+<h1 class="ribbon">Terms of Use</h1>
+<p class="meta">Last updated December 13, 2026</p>
+<p class="card intro">By using Carom Café, published by annirdev, you agree to these terms. Apple’s <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Licensed Application End User License Agreement</a> also applies.</p>
+<section class="card doc">
+<h2>Coins and other game items</h2>
+<p>Coins, lives, shots, boosters and themes are game items. They have no real-money value, can’t be exchanged for money or moved to another player, and only work inside the game.</p>
+<p>Bought coins are added once, to the device you bought them on.</p>
+<h2>Your progress is saved on your device</h2>
+<p>Progress and coins are stored only on your iPhone or iPad. Deleting the game or using Reset progress erases them, including bought coins, and we can’t restore them.</p>
+<h2>Refunds</h2>
+<p>Purchases are made through Apple, and Apple handles refunds at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+<h2>Ads and rewards</h2>
+<p>Rewards for watching an ad are given only after the ad has played to the end, and each kind of reward can be watched a limited number of times a day. Ads are provided by Google.</p>
+<p>We may change rewards, prices, limits and game content in updates.</p>
+<h2>Fair play</h2>
+<p>Don’t hack, modify or automate the game, or use bugs to cheat. Scores gained this way may be removed from the leaderboards.</p>
+<h2>No guarantees</h2>
+<p>We work hard to keep the game running well, but it is provided “as is”, and we can’t promise it will always be available or free of errors. As far as the law allows, we aren’t liable for indirect losses. Nothing in these terms limits your rights as a consumer under the law of your country.</p>
+<h2>Law</h2>
+<p>These terms are governed by the laws of Finland. If you live in another country, its consumer protection laws still apply to you.</p>
+<h2>Contact</h2>
+<p><a href="mailto:annirdev@gmail.com">annirdev@gmail.com</a></p>
+</section>
+
+</main>
+<footer class="wrap">© 2026 annirdev · <a href="mailto:annirdev@gmail.com">annirdev@gmail.com</a></footer>
+</body>
+</html>
